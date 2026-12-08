@@ -4,17 +4,17 @@
 
 **High-FPS Browser Platformer Engine & Retro Arcade Experience**
 
-[![Release](https://shields.io)](https://github.com)
-[![Vercel](https://shields.io)](https://vercel.app)
-[![TypeScript](https://shields.io)](https://typescriptlang.org)
-[![PixiJS](https://shields.io)](https://pixijs.com)
-[![React](https://shields.io)](https://react.dev)
-[![TanStack](https://shields.io)](https://tanstack.com)
-[![Vite](https://shields.io)](https://vitejs.dev)
-[![Tailwind CSS](https://shields.io)](https://tailwindcss.com)
-[![Last Commit](https://shields.io)](https://github.com)
+[![Release](https://shields.io/github/v/release/CakemanGit/super-typescript-bros?style=for-the-badge&color=brightgreen)](https://github.com)
+[![Vercel](https://shields.io/website?url=https%3A%2F%2Fsuper-typescript-bros.vercel.app&style=for-the-badge&label=Live%20Demo)](https://vercel.app)
+[![TypeScript](https://shields.io/badge/TypeScript-5.7-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://typescriptlang.org)
+[![PixiJS](https://shields.io/badge/PixiJS-v8.23-E72264?style=for-the-badge)](https://pixijs.com)
+[![React](https://shields.io/badge/React-19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev)
+[![TanStack](https://shields.io/badge/TanStack-Start-FF4154?style=for-the-badge)](https://tanstack.com)
+[![Vite](https://shields.io/badge/Vite-8.2-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev)
+[![Tailwind CSS](https://shields.io/badge/Tailwind_CSS-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
+[![Last Commit](https://shields.io/github/last-commit/CakemanGit/super-typescript-bros?style=for-the-badge&color=orange)](https://github.com)
 
-[🎮 Play Live Demo](https://vercel.app) · [🐞 Report Bug](https://github.com/CakemanGit/super-typescript-bros/issues) · [📦 Releases](https://github.com/CakemanGit/super-typescript-bros/releases)
+[🎮 Play Live Demo](https://super-typescript-bros.vercel.app) · [🐞 Report Bug](https://github.com/CakemanGit/super-typescript-bros/issues) · [📦 Releases](https://github.com/CakemanGit/super-typescript-bros/releases)
 
 </div>
 
