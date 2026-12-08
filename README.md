@@ -52,6 +52,21 @@
 * **Styling:** Tailwind CSS v4
 * **Build & Tooling:** Vite 8, ESLint, Prettier
 
+## 📸 Screenshots
+
+<div align="center">
+
+| Title Screen & World Select | World 1-1 (CRT Shader Mode) |
+| :---: | :---: |
+| ![Title Screen](./docs/images/title-screen.png) | ![Gameplay World 1-1](./docs/images/gameplay-1-1.png) |
+
+| Secret Null World (-1) | Developer Cheat Console (`~`) |
+| :---: | :---: |
+| ![Null World](./docs/images/null-world.png) | ![Cheat Console](./docs/images/cheat-console.png) |
+
+</div>
+
+
 ## 📦 Local Development
 
 ```bash
