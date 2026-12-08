@@ -58,11 +58,11 @@
 
 | Title Screen & World Select | World 1-1 (CRT Shader Mode) |
 | :---: | :---: |
-| ![Title Screen](./docs/images/title-screen.png) | ![Gameplay World 1-1](./docs/images/gameplay-1-1.png) |
+| <img width="1895" height="1030" alt="Знімок екрана 2026-12-08 210555" src="https://github.com/user-attachments/assets/d4cc0a76-072c-44ad-b694-fa784b5ff043" /> | !<img width="1617" height="897" alt="Знімок екрана 2026-12-08 210613" src="https://github.com/user-attachments/assets/c08e96a3-0e45-4332-96d1-88d457a99a11" /> |
 
 | Secret Null World (-1) | Developer Cheat Console (`~`) |
 | :---: | :---: |
-| ![Null World](./docs/images/null-world.png) | ![Cheat Console](./docs/images/cheat-console.png) |
+| <img width="1613" height="893" alt="Знімок екрана 2026-12-08 210639" src="https://github.com/user-attachments/assets/50dbc67f-efc3-4308-a65a-0fa3108445be" /> | !<img width="1917" height="1030" alt="Знімок екрана 2026-12-08 210659" src="https://github.com/user-attachments/assets/1dcde7e2-ba79-4ada-9e3d-fbcc515a7dfe" /> |
 
 </div>
 
